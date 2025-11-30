@@ -37,6 +37,14 @@ pub fn runRust(path: []const u8, allocator: std.mem.Allocator) ?std.process.Chil
     return std.process.Child.init(&.{parsed_name}, allocator);
 }
 
+pub fn runZig(path: []const u8, allocator: std.mem.Allocator) ?std.process.Child{
+    return std.process.Child.init(&.{"zig", "run", path, "-Doptimize=ReleaseFast"}, allocator);
+}
+
+pub fn runGo(path: []const u8, allocator: std.mem.Allocator) ?std.process.Child{
+    return std.process.Child.init(&.{"go", "run", path}, allocator);
+}
+
 pub fn runPython(path: []const u8, allocator: std.mem.Allocator) ?std.process.Child{
     return std.process.Child.init(&.{"python" , path}, allocator);
 }
