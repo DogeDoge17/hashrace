@@ -38,7 +38,7 @@ pub fn runRust(path: []const u8, allocator: std.mem.Allocator) ?std.process.Chil
 }
 
 pub fn runZig(path: []const u8, allocator: std.mem.Allocator) ?std.process.Child{
-    return std.process.Child.init(&.{"zig", "run", path, "-Doptimize=ReleaseFast"}, allocator);
+    return std.process.Child.init(&.{"zig", "run", path, "-Doptimize=ReleaseFast", "-O", "ReleaseFast"}, allocator);
 }
 
 pub fn runGo(path: []const u8, allocator: std.mem.Allocator) ?std.process.Child{

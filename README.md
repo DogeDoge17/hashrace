@@ -1,5 +1,25 @@
 # hashrace
 
+and the winner issss zig!!!! 
+
+* Zig -	108,894,521
+* Go -	100,895,712
+* C++ -	64,441,825
+* Rust -    43,939,668
+* Python -  6,563,378
+* Bun - 823,943
+* Node -	817,227
+
+# Usage
+
+have python, go, bun, rust, node, zig, and gcc installed
+
+```
+zig build run
+```
+
+# prezig optimize 
+
 and the winner iissssss..... go?? bro idk if i did these right
 
 * Go – 111,538,219
@@ -11,11 +31,3 @@ and the winner iissssss..... go?? bro idk if i did these right
 * Zig – 1,428,861
 
 son im crine i gotta redo ts zigggggg 😭😭😭😭😭😭😭😭 budyyyy😭😭😭😭😭😭 what is thisss
-
-# Usage
-
-have bun, rust, node, zig, and gcc installed
-
-```
-zig build run
-```
